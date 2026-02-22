@@ -136,3 +136,4 @@ Frontend runs at **http://localhost:3000** and proxies `/api` to the backend.
 
 - Mobile: collapsible sidebar, touch-friendly buttons, single-column layouts.
 - Desktop: sidebar always visible, max-width content area.
+"# Krushika-Keerthi" 
